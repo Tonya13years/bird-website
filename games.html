@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1 class="page-title">Ігри</h1>
+
+<div class="games-container">
+    <div class="game-card">
+        <h3>Вікторина "Вгадай птаха"</h3>
+        <p>Спробуйте вгадати птаха по опису</p>
+        <button class="btn" onclick="startQuiz()">Почати вікторину</button>
+    </div>
+    
+    <div class="game-card">
+        <h3>Гра "Пам'ять"</h3>
+        <p>Знайдіть пари однакових птахів</p>
+        <button class="btn" onclick="startMemoryGame()">Почати гру</button>
+    </div>
+</div>
+
+<div id="quiz" class="quiz-container" style="display: none;">
+    <h3>Вікторина</h3>
+    <div id="quiz-question"></div>
+    <div id="quiz-options"></div>
+    <button class="btn" onclick="nextQuestion()">Наступне питання</button>
+</div>
+{% endblock %}

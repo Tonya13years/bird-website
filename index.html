@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="hero">
+    <h1>Ласкаво просимо до світу птахів</h1>
+    <p>Відкрийте для себе дивовижний світ птахів</p>
+    <a href="{{ url_for('birds') }}" class="btn">Дізнатися більше</a>
+</div>
+
+<div class="features">
+    <div class="feature-card">
+        <h3>🐦 Види птахів</h3>
+        <p>Познайомтеся з різними видами птахів</p>
+    </div>
+    <div class="feature-card">
+        <h3>🎮 Ігри</h3>
+        <p>Пограйте в цікаві ігри про птахів</p>
+    </div>
+    <div class="feature-card">
+        <h3>📚 Факти</h3>
+        <p>Дізнайтеся цікаві факти про птахів</p>
+    </div>
+</div>
+{% endblock %}

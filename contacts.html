@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1 class="page-title">Контакти</h1>
+
+<div class="contact-container">
+    <div class="contact-info">
+        <h3>Зв'яжіться з нами</h3>
+        <p>📧 email@example.com</p>
+        <p>📞 +380 00 000 0000</p>
+    </div>
+    
+    <form class="contact-form" method="POST">
+        <input type="text" name="name" placeholder="Ваше ім'я" required>
+        <input type="email" name="email" placeholder="Ваш email" required>
+        <textarea name="message" placeholder="Ваше повідомлення" rows="5" required></textarea>
+        <button type="submit" class="btn">Надіслати</button>
+    </form>
+</div>
+
+{% with messages = get_flashed_messages() %}
+    {% if messages %}
+        <div class="flash-message">
+            {{ messages[0] }}
+        </div>
+    {% endif %}
+{% endwith %}
+{% endblock %}
